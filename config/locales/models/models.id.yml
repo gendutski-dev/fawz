@@ -1,0 +1,11 @@
+---
+id:
+  activerecord:
+    attributes:
+      user:
+        email_address: Email
+        name: Nama
+        password: Kata sandi
+    models:
+      mosque: Masjid
+      user: Pengguna

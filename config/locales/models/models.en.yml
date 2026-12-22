@@ -1,0 +1,11 @@
+---
+en:
+  activerecord:
+    attributes:
+      user:
+        email_address: Email
+        name: Name
+        password: Password
+    models:
+      mosque: Mosque
+      user: User
