@@ -8,7 +8,8 @@
 /.bundle
 
 # Ignore all environment files.
-/.env*
+.env*
+!.env.example
 
 # Ignore all logfiles and tempfiles.
 /log/*
@@ -32,6 +33,9 @@
 
 # Ignore master key for decrypting credentials and more.
 /config/master.key
+/config/credentials.yml.enc
+/config/credentials/*.key
+/config/credentials/*.yml.enc
 
 /app/assets/builds/*
 !/app/assets/builds/.keep
