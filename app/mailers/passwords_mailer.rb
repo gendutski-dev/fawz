@@ -4,7 +4,7 @@ class PasswordsMailer < ApplicationMailer
     locale = user.locale.presence_in(I18n.available_locales.map(&:to_s)) || I18n.default_locale
 
     I18n.with_locale(locale) do
-      mail to: user.email_address, subject: default_i18n_subject
+      mail to: user.email_address, subject: t("passwords_mailer.reset.subject")
     end
   end
 end

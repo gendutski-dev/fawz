@@ -5,7 +5,7 @@ id:
       button: Buat kata sandi baru
       expires: Tautan ini berlaku selama %{duration}.
       fallback: 'Jika tombol tidak berfungsi, salin tautan berikut ke browser Anda:'
-      greeting: Assalamu’alaikum, %{name}.
+      greeting: Assalamu`alaikum, %{name}.
       ignore: Jika Anda tidak memintanya, abaikan email ini. Kata sandi Anda tidak berubah.
       intro: Kami menerima permintaan untuk mengatur ulang kata sandi akun Fawz Anda.
       subject: Atur ulang kata sandi Fawz

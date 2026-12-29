@@ -38,7 +38,8 @@ module Authentication
     end
 
     def request_authentication
-      session[:return_to] = request.fullpath if request.get?
+      # Only GET requests are stored as the destination after login.
+      session[:return_to] = request.fullpath if request.request_method == "GET"
       redirect_to login_path
     end
 
