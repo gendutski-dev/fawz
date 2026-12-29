@@ -1,13 +1,68 @@
 <!DOCTYPE html>
-<html>
+<html lang="<%= I18n.locale %>">
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <style>
-      /* Email styles need to be inline */
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fawz</title>
   </head>
 
-  <body>
-    <%= yield %>
+  <body style="margin: 0; padding: 0; background-color: #F6FAF7; font-family: Arial, Helvetica, sans-serif; color: #17201B;">
+
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #F6FAF7; padding: 40px 16px;">
+      <tr>
+        <td align="center">
+
+          <!-- Main container -->
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width: 560px; background-color: #ffffff; border-radius: 12px; overflow: hidden;">
+
+            <!-- Header -->
+            <tr>
+              <td align="center" bgcolor="#0C4639" style="padding: 28px 24px; border-bottom: 6px solid #EDA82B;">
+                <h1 style="margin: 0; font-size: 24px; line-height: 32px; font-weight: 700; color: #ffffff;">
+                  Fawz
+                </h1>
+                <p style="margin: 6px 0 0; font-size: 13px; color: #E5F2ED;">
+                  <%= t("layouts.mailer.tagline") %>
+                </p>
+              </td>
+            </tr>
+
+            <!-- Content -->
+            <tr>
+              <td style="padding: 40px 32px;">
+                <%= yield %>
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td align="center" style="padding: 24px 32px; background-color: #F6FAF7; border-top: 1px solid #E5F2ED;">
+                <p style="margin: 0 0 8px; font-size: 12px; line-height: 20px; color: #4B5750;">
+                  <%= t("layouts.mailer.sent_by") %>
+                </p>
+
+                <p style="margin: 0; font-size: 12px; line-height: 20px; color: #5F6B65;">
+                  &copy; <%= Time.current.year %> Fawz
+                </p>
+              </td>
+            </tr>
+
+          </table>
+
+          <!-- Bottom note -->
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width: 560px;">
+            <tr>
+              <td align="center" style="padding: 24px 16px;">
+                <p style="margin: 0; font-size: 11px; line-height: 18px; color: #5F6B65;">
+                  <%= t("layouts.mailer.no_reply") %>
+                </p>
+              </td>
+            </tr>
+          </table>
+
+        </td>
+      </tr>
+    </table>
+
   </body>
 </html>

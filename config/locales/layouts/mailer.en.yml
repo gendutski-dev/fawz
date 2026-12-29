@@ -1,0 +1,7 @@
+---
+en:
+  layouts:
+    mailer:
+      no_reply: Please do not reply to this email.
+      sent_by: This email was sent automatically by Fawz.
+      tagline: Zakat fitrah, infaq, and fidyah records

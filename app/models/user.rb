@@ -1,4 +1,6 @@
 class User < ApplicationRecord
+  PASSWORD_RESET_EXPIRATION = 15.minutes
+
   has_secure_password
   has_many :sessions, dependent: :destroy
   belongs_to :mosque

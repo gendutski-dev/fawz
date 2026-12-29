@@ -1,0 +1,12 @@
+---
+en:
+  passwords_mailer:
+    reset:
+      button: Create a new password
+      expires: This link is valid for %{duration}.
+      fallback: 'If the button doesn''t work, copy this link into your browser:'
+      greeting: Assalamu’alaikum, %{name}.
+      ignore: If you didn't ask for this, ignore this email. Your password stays the same.
+      intro: We received a request to reset the password for your Fawz account.
+      subject: Reset your Fawz password
+      title: Reset your password

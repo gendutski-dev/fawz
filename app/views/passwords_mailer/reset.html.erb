@@ -1,6 +1,19 @@
-<p>
-  You can reset your password on
-  <%= link_to "this password reset page", edit_password_url(@user.password_reset_token) %>.
+<% url = edit_password_url(@user.password_reset_token) %>
 
-  This link will expire in <%= distance_of_time_in_words(0, @user.password_reset_token_expires_in) %>.
-</p>
+<h2 style="margin: 0 0 16px; font-size: 22px; line-height: 30px; color: #0C4639;"><%= t(".title") %></h2>
+<p style="margin: 0 0 20px; font-size: 16px; line-height: 26px; color: #17201B;"><%= t(".greeting", name: @user.name) %></p>
+<p style="margin: 0 0 20px; font-size: 16px; line-height: 26px; color: #17201B;"><%= t(".intro") %></p>
+
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin: 0 auto 24px;">
+  <tr>
+    <td align="center" bgcolor="#1A6B4A" style="border-radius: 8px;">
+      <a href="<%= url %>" style="display: inline-block; padding: 14px 32px; font-size: 16px; font-weight: 700; color: #ffffff; text-decoration: none;"><%= t(".button") %></a>
+    </td>
+  </tr>
+</table>
+
+<p style="margin: 0 0 20px; font-size: 16px; line-height: 26px; color: #17201B;"><%= t(".expires", duration: distance_of_time_in_words(0, @user.password_reset_token_expires_in)) %></p>
+<p style="margin: 0 0 20px; font-size: 16px; line-height: 26px; color: #17201B;"><%= t(".ignore") %></p>
+
+<p style="margin: 0 0 8px; font-size: 13px; line-height: 22px; color: #4B5750;"><%= t(".fallback") %></p>
+<p style="margin: 0; font-size: 12px; line-height: 20px; word-break: break-all;"><a href="<%= url %>" style="color: #1A6B4A;"><%= url %></a></p>

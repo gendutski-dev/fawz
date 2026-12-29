@@ -1,21 +1,47 @@
-<div class="mx-auto md:w-2/3 w-full">
-  <% if alert = flash[:alert] %>
-    <p class="py-2 px-3 bg-red-50 mb-5 text-red-500 font-medium rounded-lg inline-block" id="alert"><%= alert %></p>
-  <% end %>
+  <% content_for :title, t(".page_title") %>
 
-  <h1 class="font-bold text-4xl">Update your password</h1>
+<h1 class="text-3xl font-bold"><%= t(".title") %></h1>
+<p class="mt-2 mb-8 text-gray-700"><%= t(".subtitle") %></p>
 
-  <%= form_with url: password_path(params[:token]), method: :put, class: "contents" do |form| %>
-    <div class="my-5">
-      <%= form.password_field :password, required: true, autocomplete: "new-password", placeholder: "Enter new password", maxlength: 72, class: "block shadow-sm rounded-md border border-gray-400 focus:outline-solid focus:outline-blue-600 px-3 py-2 mt-2 w-full" %>
+<%= form_with url: password_path(params[:token]), method: :put, class: "mt-8 space-y-6" do |f| %>
+  <div data-controller="password-visibility">
+    <%= f.label :password, t(".password"), class: "block font-semibold mb-1" %>
+    <div class="relative">
+      <%= f.password_field :password,
+          required: true,
+          autocomplete: "new-password",
+          maxlength: 72,
+          placeholder: t(".password_placeholder"),
+          data: { password_visibility_target: "input" },
+          class: "w-full rounded-lg border-2 border-gray-500 bg-white p-3 pr-12 text-lg focus:outline-4 focus:outline-fawz-accent" %>
+      <button type="button" aria-label="<%= t('.show_password') %>" aria-pressed="false"
+          data-action="password-visibility#toggle" data-password-visibility-target="toggle"
+          data-show-label="<%= t('.show_password') %>" data-hide-label="<%= t('.hide_password') %>"
+          class="absolute inset-y-0 right-0 flex items-center px-4 text-gray-700 cursor-pointer focus-visible:outline-4 focus-visible:outline-fawz-accent">
+        <i class="fa-solid fa-eye" aria-hidden="true" data-password-visibility-target="icon"></i>
+      </button>
     </div>
+  </div>
 
-    <div class="my-5">
-      <%= form.password_field :password_confirmation, required: true, autocomplete: "new-password", placeholder: "Repeat new password", maxlength: 72, class: "block shadow-sm rounded-md border border-gray-400 focus:outline-solid focus:outline-blue-600 px-3 py-2 mt-2 w-full" %>
+  <div data-controller="password-visibility">
+    <%= f.label :password_confirmation, t(".password_confirmation"), class: "block font-semibold mb-1" %>
+    <div class="relative">
+      <%= f.password_field :password_confirmation,
+          required: true,
+          autocomplete: "new-password",
+          maxlength: 72,
+          placeholder: t(".password_confirmation_placeholder"),
+          data: { password_visibility_target: "input" },
+          class: "w-full rounded-lg border-2 border-gray-500 bg-white p-3 pr-12 text-lg focus:outline-4 focus:outline-fawz-accent" %>
+      <button type="button" aria-label="<%= t('.show_password') %>" aria-pressed="false"
+          data-action="password-visibility#toggle" data-password-visibility-target="toggle"
+          data-show-label="<%= t('.show_password') %>" data-hide-label="<%= t('.hide_password') %>"
+          class="absolute inset-y-0 right-0 flex items-center px-4 text-gray-700 cursor-pointer focus-visible:outline-4 focus-visible:outline-fawz-accent">
+        <i class="fa-solid fa-eye" aria-hidden="true" data-password-visibility-target="icon"></i>
+      </button>
     </div>
+  </div>
 
-    <div class="inline">
-      <%= form.submit "Save", class: "w-full sm:w-auto text-center rounded-md px-3.5 py-2.5 bg-blue-600 hover:bg-blue-500 text-white inline-block font-medium cursor-pointer" %>
-    </div>
-  <% end %>
-</div>
+  <%= f.submit t(".submit"), data: { turbo_submits_with: t(".submitting") },
+      class: "w-full rounded-lg bg-fawz-button p-3 text-lg font-bold text-white cursor-pointer hover:bg-fawz-main focus-visible:outline-4 focus-visible:outline-fawz-accent" %>
+<% end %>

@@ -1,0 +1,7 @@
+---
+id:
+  layouts:
+    mailer:
+      no_reply: Mohon tidak membalas email ini.
+      sent_by: Email ini dikirim otomatis oleh Fawz.
+      tagline: Pencatatan zakat fitrah, infaq, dan fidyah

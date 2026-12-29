@@ -13,15 +13,14 @@
 
   <div data-controller="password-visibility">
     <%= f.label :password, t(".password"), class: "block font-semibold mb-1" %>
-      <div class="relative">
-      <%= f.password_field :password, required: true, maxlength: 72, autocomplete: "current-password",
-            data: { password_visibility_target: "input" },
+    <div class="relative">
+      <%= f.password_field :password, required: true, maxlength: 72, data: { password_visibility_target: "input" },
       class: "w-full rounded-lg border-2 border-gray-500 bg-white p-3 pr-12 text-lg focus:outline-4 focus:outline-fawz-accent" %>
-    <button type="button" aria-label="<%= t('.show_password') %>" aria-pressed="false"
+      <button type="button" aria-label="<%= t('.show_password') %>" aria-pressed="false"
         data-action="password-visibility#toggle" data-password-visibility-target="toggle"
         data-show-label="<%= t('.show_password') %>" data-hide-label="<%= t('.hide_password') %>"
         class="absolute inset-y-0 right-0 flex items-center px-4 text-gray-700 cursor-pointer focus-visible:outline-4 focus-visible:outline-fawz-accent">
-      <i class="fa-solid fa-eye" aria-hidden="true" data-password-visibility-target="icon"></i>
+        <i class="fa-solid fa-eye" aria-hidden="true" data-password-visibility-target="icon"></i>
       </button>
     </div>
   </div>
@@ -32,7 +31,7 @@
       <%= f.label :remember, t(".remember") %>
     </div>
 
-   <%= link_to t(".forgot_password"), new_password_path,
+    <%= link_to t(".forgot_password"), new_password_path,
       class: "font-medium text-fawz-button underline hover:text-fawz-main" %>
   </div>
 
