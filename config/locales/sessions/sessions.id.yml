@@ -6,6 +6,7 @@ id:
       rate_limited: Terlalu banyak percobaan. Coba lagi beberapa menit lagi.
     new:
       email: Email
+      hide_password: Sembunyikan kata sandi
       page_title: Masuk | Fawz
       password: Kata sandi
       remember: Tetap masuk di perangkat ini
