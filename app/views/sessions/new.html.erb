@@ -3,10 +3,6 @@
 <h1 class="text-3xl font-bold"><%= t(".title") %></h1>
 <p class="mt-2 mb-8 text-gray-700"><%= t(".subtitle") %></p>
 
-<% if flash[:alert] %>
-  <p role="alert" class="mb-4 border-l-4 border-red-700 bg-red-50 p-3 text-red-900"><%= flash[:alert] %></p>
-<% end %>
-
 <%= form_with url: login_path, class: "space-y-5" do |f| %>
   <div>
     <%= f.label :email_address, t(".email"), class: "block font-semibold mb-1" %>
@@ -30,10 +26,15 @@
     </div>
   </div>
 
-  <label class="flex items-center gap-3 py-1">
-    <%= check_box_tag :remember, "1", params[:remember] == "1", class: "size-6 accent-fawz-button" %>
-    <span><%= t(".remember") %></span>
-  </label>
+  <div class="flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <%= f.check_box :remember, class: "size-6 accent-fawz-button" %>
+      <%= f.label :remember, t(".remember") %>
+    </div>
+
+   <%= link_to t(".forgot_password"), new_password_path,
+      class: "font-medium text-fawz-button underline hover:text-fawz-main" %>
+  </div>
 
   <%= f.submit t(".submit"), data: { turbo_submits_with: t(".submitting") },
         class: "w-full rounded-lg bg-fawz-button p-3 text-lg font-bold text-white cursor-pointer hover:bg-fawz-main focus-visible:outline-4 focus-visible:outline-fawz-accent" %>

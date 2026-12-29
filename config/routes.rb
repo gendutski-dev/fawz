@@ -2,6 +2,9 @@ Rails.application.routes.draw do
   get "login", to: "sessions#new"
   post "login", to: "sessions#create"
   delete "logout", to: "sessions#destroy"
+
+  resources :passwords, param: :token
+
   root "dashboard#show"
 
   resources :passwords, param: :token

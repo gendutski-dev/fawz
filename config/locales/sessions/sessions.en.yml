@@ -6,6 +6,7 @@ en:
       rate_limited: Too many attempts. Try again in a few minutes.
     new:
       email: Email
+      forgot_password: Forgot password?
       hide_password: Hide password
       page_title: Sign in | Fawz
       password: Password
