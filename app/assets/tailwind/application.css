@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+@theme {
+  --color-fawz-main: #0c4639;
+  --color-fawz-button: #1a6b4a;
+  --color-fawz-accent: #eda82b;
+  --color-fawz-soft: #e5f2ed;
+  --color-fawz-bg: #f6faf7;
+  --color-fawz-ink: #17201b;
+}

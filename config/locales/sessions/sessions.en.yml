@@ -1,0 +1,16 @@
+---
+en:
+  sessions:
+    create:
+      invalid: Wrong email or password.
+      rate_limited: Too many attempts. Try again in a few minutes.
+    new:
+      email: Email
+      page_title: Sign in | Fawz
+      password: Password
+      remember: Keep me signed in on this device
+      show_password: Show
+      submit: Sign in
+      submitting: Checking…
+      subtitle: Sign in to record contributions.
+      title: Assalamu’alaikum

@@ -1,5 +1,6 @@
 class Current < ActiveSupport::CurrentAttributes
   attribute :session
-  delegate :user, to: :session, allow_nil: true
-  delegate :mosque, to: :user, allow_nil: true
+
+  def user = session&.user
+  def mosque = user&.mosque
 end

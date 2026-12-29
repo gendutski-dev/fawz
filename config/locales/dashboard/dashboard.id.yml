@@ -1,0 +1,7 @@
+---
+id:
+  dashboard:
+    show:
+      greeting: "%{name}, %{mosque}"
+      sign_out: Keluar
+      title: Beranda

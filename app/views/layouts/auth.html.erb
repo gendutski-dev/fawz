@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="<%= I18n.locale %>">
+  <head>
+    <title><%= content_for(:title) || "Fawz" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+    <%= favicon_link_tag '/favicon.png' %>
+  </head>
+
+  <body class="min-h-screen bg-fawz-bg text-fawz-ink lg:grid lg:grid-cols-2">
+    <aside class="bg-fawz-main text-white px-6 py-6 lg:px-16 lg:py-12 lg:flex lg:flex-col">
+      <div class="flex items-center gap-3">
+        <span class="rounded-xl bg-white p-2"><%= image_tag "logo.svg", alt: "", class: "h-10 w-auto" %></span>
+        <span class="text-2xl font-bold">Fawz</span>
+      </div>
+
+      <div class="hidden lg:block my-auto max-w-lg py-10">
+        <h2 class="text-5xl font-bold leading-tight"><%= t(".headline") %></h2>
+        <p class="mt-6 text-lg leading-8 text-fawz-soft"><%= t(".description") %></p>
+
+        <div class="mt-10 rounded-lg bg-white p-6 text-fawz-ink border-t-8 border-fawz-accent">
+          <p class="text-sm text-gray-600"><%= t(".sample.label") %></p>
+          <p class="mt-2 text-xl font-bold"><%= t(".sample.kind") %></p>
+          <dl class="mt-4 border-t-2 border-dashed border-gray-300 pt-4 flex justify-between gap-4">
+            <dt><%= t(".sample.people") %></dt>
+            <dd class="font-bold"><%= t(".sample.total") %></dd>
+          </dl>
+        </div>
+      </div>
+    </aside>
+
+    <main class="flex items-start justify-center px-6 py-10 lg:items-center">
+      <div class="w-full max-w-md">
+        <%= yield %>
+      </div>
+    </main>
+  </body>
+</html>

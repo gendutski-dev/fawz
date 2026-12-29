@@ -1,0 +1,11 @@
+---
+en:
+  layouts:
+    auth:
+      description: Zakat fitrah, infaq, and fidyah are recorded and totaled automatically.
+      headline: Record zakat neatly and faithfully.
+      sample:
+        kind: Zakat fitrah
+        label: Sample receipt
+        people: 4 people
+        total: 10 kg of rice

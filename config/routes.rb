@@ -1,7 +1,9 @@
 Rails.application.routes.draw do
-  root "dashboard#index"
+  get "login", to: "sessions#new"
+  post "login", to: "sessions#create"
+  delete "logout", to: "sessions#destroy"
+  root "dashboard#show"
 
-  resource :session
   resources :passwords, param: :token
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 

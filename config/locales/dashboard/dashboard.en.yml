@@ -1,0 +1,7 @@
+---
+en:
+  dashboard:
+    show:
+      greeting: "%{name}, %{mosque}"
+      sign_out: Sign out
+      title: Home

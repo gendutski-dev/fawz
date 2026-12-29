@@ -1,0 +1,6 @@
+<div class="w-full max-w-xl mx-auto px-4 py-8">
+  <h1 class="text-2xl font-bold mb-2"><%= t(".title") %></h1>
+  <p class="mb-6"><%= t(".greeting", name: Current.user.name, mosque: Current.mosque.name) %></p>
+  <%= button_to t(".sign_out"), logout_path, method: :delete,
+        class: "rounded border-2 border-gray-700 px-4 py-3 font-semibold cursor-pointer" %>
+</div>

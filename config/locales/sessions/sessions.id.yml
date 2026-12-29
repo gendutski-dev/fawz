@@ -1,0 +1,16 @@
+---
+id:
+  sessions:
+    create:
+      invalid: Email atau kata sandi salah.
+      rate_limited: Terlalu banyak percobaan. Coba lagi beberapa menit lagi.
+    new:
+      email: Email
+      page_title: Masuk | Fawz
+      password: Kata sandi
+      remember: Tetap masuk di perangkat ini
+      show_password: Lihat
+      submit: Masuk
+      submitting: Memeriksa…
+      subtitle: Masuk untuk mencatat penerimaan.
+      title: Assalamu’alaikum

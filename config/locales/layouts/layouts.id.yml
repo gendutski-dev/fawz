@@ -1,0 +1,11 @@
+---
+id:
+  layouts:
+    auth:
+      description: Penerimaan zakat fitrah, infaq, dan fidyah tercatat dan terekap otomatis.
+      headline: Catat zakat dengan rapi dan amanah.
+      sample:
+        kind: Zakat fitrah
+        label: Contoh bukti terima
+        people: 4 jiwa
+        total: 10 kg beras
